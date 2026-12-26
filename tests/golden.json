@@ -1,0 +1,7 @@
+[
+ {"query": "How do I reset my password?", "expect": "password.md"},
+ {"query": "How do I connect to the VPN?", "expect": "vpn.md"},
+ {"query": "How do I apply for casual leave?", "expect": "leave.md"},
+ {"query": "What is the cafeteria menu today?", "expect": "could not find"},
+ {"query": "My laptop is broken", "expect": "Ticket created"}
+]
